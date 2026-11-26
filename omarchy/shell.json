@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "bar": {
+    "layout": {
+      "center": [
+        {
+          "id": "cogitator.indicators"
+        },
+        {
+          "id": "cogitator.control"
+        },
+        {
+          "id": "cogitator.keyboard-layout"
+        },
+        {
+          "id": "cogitator.clock",
+          "format": "dddd HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "verticalFormat": "HH\n—\nmm",
+          "birthYear": 1990,
+          "lifeExpectancy": 90
+        },
+        {
+          "id": "omarchy.elsewhen",
+          "cities": [
+            {
+              "name": "Eastern",
+              "zone": "US/Eastern"
+            },
+            {
+              "name": "London",
+              "zone": "Europe/London"
+            },
+            {
+              "name": "Dubai",
+              "zone": "Asia/Dubai"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            }
+          ],
+          "hour24": false
+        },
+        {
+          "id": "cogitator.weather"
+        },
+        {
+          "id": "cogitator.microphone"
+        },
+        {
+          "id": "cogitator.system-update"
+        }
+      ],
+      "tray": [],
+      "centerEnd": [],
+      "centerBegin": [],
+      "left": [
+        {
+          "id": "cogitator.menu"
+        },
+        {
+          "id": "cogitator.workspaces"
+        }
+      ],
+      "right": [
+        {
+          "id": "cogitator.tray"
+        },
+        {
+          "id": "cogitator.agents"
+        },
+        {
+          "id": "cogitator.bluetooth"
+        },
+        {
+          "id": "cogitator.network"
+        },
+        {
+          "id": "cogitator.audio"
+        },
+        {
+          "id": "cogitator.monitor"
+        },
+        {
+          "id": "cogitator.power",
+          "showPercentage": true
+        }
+      ]
+    },
+    "position": "top",
+    "transparent": true,
+    "centerAnchor": "cogitator.clock",
+    "id": "cogitator.bar"
+  },
+  "plugins": [
+    {
+      "id": "io.voxtype.settings"
+    },
+    {
+      "id": "cogitator.battery"
+    },
+    {
+      "id": "cogitator.clipboard"
+    },
+    {
+      "id": "cogitator.dev-gallery"
+    },
+    {
+      "id": "cogitator.disk-speedtest"
+    },
+    {
+      "id": "cogitator.emojis"
+    },
+    {
+      "id": "cogitator.idle"
+    },
+    {
+      "id": "cogitator.image-picker"
+    },
+    {
+      "id": "cogitator.lock"
+    },
+    {
+      "id": "cogitator.nightlight"
+    },
+    {
+      "id": "cogitator.notifications"
+    },
+    {
+      "id": "cogitator.osd"
+    },
+    {
+      "id": "cogitator.polkit"
+    },
+    {
+      "id": "cogitator.reminders"
+    },
+    {
+      "id": "cogitator.speedtest"
+    },
+    {
+      "id": "cogitator.wifiqr"
+    },
+    {
+      "id": "cogitator-rite"
+    }
+  ],
+  "disabledPlugins": [
+    "omarchy.agents",
+    "omarchy.audio",
+    "omarchy.bar",
+    "omarchy.battery",
+    "omarchy.bluetooth",
+    "omarchy.clipboard",
+    "omarchy.clock",
+    "omarchy.dev-gallery",
+    "omarchy.disk-speedtest",
+    "omarchy.emojis",
+    "omarchy.idle",
+    "omarchy.image-picker",
+    "omarchy.indicators",
+    "omarchy.keyboard-layout",
+    "omarchy.lock",
+    "omarchy.menu",
+    "omarchy.microphone",
+    "omarchy.monitor",
+    "omarchy.network",
+    "omarchy.nightlight",
+    "omarchy.notifications",
+    "omarchy.osd",
+    "omarchy.polkit",
+    "omarchy.power",
+    "omarchy.reminders",
+    "omarchy.speedtest",
+    "omarchy.system-update",
+    "omarchy.tray",
+    "omarchy.weather",
+    "omarchy.wifiqr",
+    "omarchy.workspaces"
+  ]
+}

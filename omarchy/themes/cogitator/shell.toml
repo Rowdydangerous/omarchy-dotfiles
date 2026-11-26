@@ -1,0 +1,143 @@
+[bar]
+background = "#0b0b09"
+background-alpha = 1.0
+text = "#dfd0ad"
+active = "#b64a35"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 30
+
+[hyprland]
+active-border = "rgba(d3a62cee) rgba(7b2d21ee) 45deg"
+active-border-foreground = "#dfd0ad"
+
+[controls]
+normal-color = "#dfd0ad"
+normal-fill-alpha = 0.02
+normal-border = "#554a35"
+normal-border-width = 1
+normal-border-alpha = 0.65
+hover-cursor-color = "#d3a62c"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "#d3a62c"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.65
+focus-color = "#d3a62c"
+focus-fill-alpha = 0.08
+focus-border = "#d3a62c"
+focus-border-width = 1
+focus-border-alpha = 0.65
+selected-color = "#d3a62c"
+selected-fill-alpha = 0.14
+selected-border = "#d3a62c"
+selected-border-width = 1
+selected-border-alpha = 0.8
+pressed-fill-alpha = 0.18
+selection-fill-alpha = 0.28
+
+[spacing]
+scale = 0.94
+scale-with-font = true
+control-height = 27
+popup-row-height = 27
+row-gap = 6
+panel-gap = 12
+panel-padding = 16
+popup-padding = 12
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+title = 14
+heading = 16
+display = 23
+display-large = 27
+
+[popups]
+background = "#0b0b09"
+background-alpha = 1.0
+text = "#dfd0ad"
+border = "#554a35"
+border-alpha = 1.0
+border-width = 1
+
+[tooltip]
+background = "#070705"
+background-alpha = 0.98
+text = "#dfd0ad"
+border = "#554a35"
+border-alpha = 1.0
+
+[notifications]
+background = "#0b0b09"
+background-alpha = 1.0
+text = "#dfd0ad"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = "1 1 1 3"
+countdown = "#d3a62c"
+
+[launcher]
+background = "#0b0b09"
+background-alpha = 0.98
+text = "#dfd0ad"
+border = "#554a35"
+border-alpha = 1.0
+scrim = "#040403"
+scrim-alpha = 0.72
+selected-background = "#d3a62c"
+selected-background-alpha = 0.16
+selected-text = "#edc95b"
+selected-border = "#d3a62c"
+selected-border-alpha = 0.7
+
+[menu]
+background = "#0b0b09"
+background-alpha = 1.0
+text = "#dfd0ad"
+border = "#554a35"
+border-alpha = 1.0
+scrim = "#040403"
+scrim-alpha = 0.64
+selected-background = "#d3a62c"
+selected-background-alpha = 0.14
+selected-text = "#edc95b"
+selected-border = "#d3a62c"
+selected-border-alpha = 0.65
+
+[polkit]
+background = "#0b0b09"
+background-alpha = 1.0
+text = "#dfd0ad"
+text-error = "#db654b"
+border = "hyprland.active-border"
+border-error = "#db654b"
+border-alpha = 1.0
+scrim = "#040403"
+scrim-alpha = 0.72
+accent = "#d3a62c"
+
+[lock]
+background = "#0b0b09"
+background-alpha = 0.9
+text = "#dfd0ad"
+placeholder = "#75694f"
+text-error = "#db654b"
+border = "#554a35"
+border-active = "hyprland.active-border"
+border-error = "#db654b"
+border-alpha = 1.0
+selection = "#d3a62c"
+selection-alpha = 0.4
+
+[image-picker]
+scrim = "#040403"
+scrim-alpha = 0.72
+text = "#dfd0ad"
+selected-border = "#d3a62c"
+selected-border-alpha = 1.0
+unselected-border = "#554a35"
+unselected-border-alpha = 0.5

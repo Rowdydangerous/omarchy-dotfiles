@@ -1,0 +1,87 @@
+#!/bin/bash
+
+# Post-theme hook to fix transparency in GTK themes
+# Runs after 10-gtk.sh to apply transparency fixes
+
+gtk3_file="$HOME/.config/gtk-3.0/gtk.css"
+gtk4_file="$HOME/.config/gtk-4.0/gtk.css"
+
+# Transparency fix CSS
+fix_css="
+/* Transparency fix for Osaka Jade theme */
+window, headerbar, menubar, toolbar, .sidebar, view, .content-view, .text-view {
+    background-color: @window_bg_color;
+    background-image: none;
+}
+
+@define-color borders @bright_black;
+@define-color unfocused_borders @bright_black;
+
+popover, popover.background, popover > box {
+    background-color: @popover_bg_color;
+}
+
+headerbar {
+    background-color: @headerbar_bg_color;
+    border-bottom: 1px solid @borders;
+}
+
+.sidebar {
+    background-color: @sidebar_bg_color;
+    border-right: 1px solid @borders;
+}
+
+.view, .content-view, .text-view {
+    background-color: @view_bg_color;
+}
+
+.card {
+    background-color: @card_bg_color;
+}
+
+popover, popover.background, popover > box {
+    background-color: @popover_bg_color;
+}
+
+messagedialog {
+    background-color: @dialog_bg_color;
+}
+
+* {
+    background-color: @theme_bg_color;
+}
+
+:selected {
+    background-color: @theme_selected_bg_color;
+}
+
+button {
+    background-color: @theme_bg_color;
+}
+
+button:backdrop {
+    background-color: @theme_unfocused_bg_color;
+}
+
+/* Override alpha transparency for borders */
+@define-color borders @bright_black;
+@define-color unfocused_borders @bright_black;
+"
+
+# Apply fix to GTK 3
+if [ -f "$gtk3_file" ]; then
+    # Remove any existing fix section
+    sed -i '/\/\* Transparency fix for Osaka Jade theme \*/,/^$/d' "$gtk3_file"
+    # Append fix
+    echo "$fix_css" >> "$gtk3_file"
+fi
+
+# Apply fix to GTK 4
+if [ -f "$gtk4_file" ]; then
+    sed -i '/\/\* Transparency fix for Osaka Jade theme \*/,/^$/d' "$gtk4_file"
+    echo "$fix_css" >> "$gtk4_file"
+fi
+
+# Restart affected apps
+pkill -f xdg-desktop-portal-gtk 2>/dev/null || true
+require_restart "nautilus"

@@ -1,0 +1,21 @@
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Backups (Omarchy creates timestamped .bak files)
+*.bak
+*.bak.*
+
+# Local secrets — never commit these
+.env
+*.key
+*.pem
+id_*
+id_*.pub
+known_hosts
+ssh/
+
+# Theme background binaries (machine-specific wallpaper)
+omarchy/themes/*/backgrounds/
