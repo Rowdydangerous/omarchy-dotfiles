@@ -55,15 +55,6 @@ for workspace = 1, 10 do
   )
 end
 
--- cogitator-v2-super-space-begin
--- While engaged, SUPER+SPACE toggles the Application Cogitator; otherwise
--- it falls through to the stock Omarchy menu. Managed by cogitator-v2;
--- delete this block (or run `cogitator uninstall`) to restore stock keys.
-hl.unbind("SUPER + SPACE")
-o.bind("SUPER + SPACE", "Cogitator menu", "/home/rowdy/.config/cogitator-v2/cogitator-menu")
-o.rebind("SUPER + ALT + SPACE", "Cogitator applications", "/home/rowdy/.config/cogitator-v2/cogitator-menu apps")
--- cogitator-v2-super-space-end
-
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
 if o.dictation_installed and o.dictation_installed() then
